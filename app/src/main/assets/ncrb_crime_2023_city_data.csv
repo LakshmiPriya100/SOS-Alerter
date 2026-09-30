@@ -1,0 +1,20 @@
+city,state,latitude,longitude,cases_2023,population_lakh_2011,crime_rate_per_lakh_2023,risk_band
+Ahmedabad,Gujarat,23.0225,72.5714,1360,30.0,45.3,LOW
+Bengaluru,Karnataka,12.9716,77.5946,4870,40.6,120.0,MEDIUM
+Chennai,Tamil Nadu,13.0827,80.2707,745,43.1,17.3,LOW
+Coimbatore,Tamil Nadu,11.0168,76.9558,244,10.7,22.7,LOW
+Delhi City,Delhi,28.6139,77.2090,13366,75.8,176.4,HIGH
+Ghaziabad,Uttar Pradesh,28.6692,77.4538,904,11.0,82.1,MEDIUM
+Hyderabad,Telangana,17.3850,78.4867,3822,37.6,101.5,MEDIUM
+Indore,Madhya Pradesh,22.7196,75.8577,1919,10.4,184.9,HIGH
+Jaipur,Rajasthan,26.9124,75.7873,3872,14.5,266.3,HIGH
+Kanpur,Uttar Pradesh,26.4499,80.3319,2071,13.4,155.1,HIGH
+Kochi,Kerala,9.9312,76.2673,783,10.8,72.8,MEDIUM
+Kolkata,West Bengal,22.5726,88.3639,1746,67.9,25.7,LOW
+Kozhikode,Kerala,11.2588,75.7804,627,10.6,58.9,LOW
+Lucknow,Uttar Pradesh,26.8467,80.9462,2902,13.8,209.9,HIGH
+Mumbai,Maharashtra,19.0760,72.8777,6025,85.2,70.7,MEDIUM
+Nagpur,Maharashtra,21.1458,79.0882,1556,12.2,127.3,HIGH
+Patna,Bihar,25.5941,85.1376,1162,9.6,121.2,MEDIUM
+Pune,Maharashtra,18.5204,73.8567,2550,23.9,106.7,MEDIUM
+Surat,Gujarat,21.1702,72.8311,869,19.7,44.1,LOW
