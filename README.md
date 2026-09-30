@@ -90,7 +90,7 @@ Recommended README section after publishing:
 ```markdown
 ## GitHub Repository
 
-[View the source code](YOUR_EXACT_GITHUB_REPOSITORY_URL)
+[View the source code](https://github.com/SatyaSri251/SOS-alerter)
 ```
 
 ## License
